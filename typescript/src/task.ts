@@ -1,22 +1,23 @@
+export class Task {
+  constructor(
+    private _id: number,
+    private _description: string,
+    private _done: boolean,
+  ) {}
 
-export class Task
-{
-    constructor(private _id: number, private _description: string, private _done: boolean) {}
+  get id() {
+    return this._id;
+  }
 
-    get id() {
-        return this._id;
-    }
+  get description() {
+    return this._description;
+  }
 
-    get description() {
-        return this._description;
-    }
+  get done() {
+    return this._done;
+  }
 
-    get done() {
-        return this._done;
-    }
-
-    set done(val: boolean) {
-        this._done = val;
-    }
+  set done(val: boolean) {
+    this._done = val;
+  }
 }
-
